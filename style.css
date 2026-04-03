@@ -11,17 +11,15 @@ body {
 .card-parent {
     display: flex;
     align-items: center;
-    justify-content: space- space-between;
+    justify-content: space-between;
     flex-wrap: wrap;
-    margin: 0 ;
 }
 
 .card {
-    width: 500px;
-    height: 300px;
-    border: 1px solid aqua;
-    box-shadow: 2px 3px;
+    width: 410px;
+    height: 350px;
+    box-shadow: 0px 3px 1px #c8f1eb;
     margin: 10px;
-    background-color: #ccc;
-    border-radius: 10px;
+    background-color: maroon;
+    border-radius: 7px;
 }
